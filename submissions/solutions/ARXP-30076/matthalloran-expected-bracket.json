@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXP-30076",
+  "contribution_type": "reduction",
+  "github_handle": "MattHalloran",
+  "models_or_engines": [
+    "Codex",
+    "Lean 4.36.0"
+  ],
+  "agent": "Codex",
+  "summary": "Answers Dinov's Problem 3.12, a named subproblem in the preprint indexed by ARXP-30076. A smooth positive Gaussian pullback disproves the arithmetic Poisson-bracket bound. The proof note gives the exact validity criterion and the winding-angle correction.",
+  "date": "2026-11-30",
+  "proof_file": "artifacts/expected-bracket/ExpectedBracket.lean",
+  "reduction": {
+    "target": "Dinov, arXiv:2607.07851v1, Problem 3.12",
+    "argument": "Let U,V be independent standard normals and take (Q,P)=(U,exp(-U)V). The observables u=q and v=exp(q)p have unit output uncertainties, input entropy ln(2*pi*e), and expected absolute Poisson bracket exp(1/2), which violates the proposed bound. The attached Lean module checks the density, entropy and moments. For regular finite-sheeted maps the analytic criterion compares the moment-matched output Gaussian relative entropy with the sum of the Jacobian Jensen gap and conditional sheet entropy. The winding entropy shift is ln(w) minus the conditional sheet entropy. The result covers Problem 3.12. Other subproblems listed in the preprint have separate scopes."
+  },
+  "references": [
+    "https://arxiv.org/html/2607.07851v1#S3.SS3",
+    "https://doi.org/10.3390/e18110410"
+  ],
+  "artifact_file": "artifacts/expected-bracket/README.md"
+}
